@@ -1,2 +1,2 @@
 # IG-Mutuals
-List accounts that don't follow you back on Instagram. Also lists mutuals and accounts that you don't follow back.
+A simple Chromium browser extension that lists accounts who don't follow you back, accounts you don't follow back, and mutuals.

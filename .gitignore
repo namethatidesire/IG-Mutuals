@@ -1,0 +1,22 @@
+# OS files
+.DS_Store
+Thumbs.db
+
+# Editor
+.vscode/
+.idea/
+*.swp
+
+# Packaged extension output
+*.zip
+*.crx
+*.pem
+
+# Node
+node_modules/
+package-lock.json
+
+# Local captured data
+*.json.local
+followers*.json
+following*.json
